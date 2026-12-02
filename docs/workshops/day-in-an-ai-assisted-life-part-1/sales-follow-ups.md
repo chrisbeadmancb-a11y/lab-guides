@@ -2,10 +2,10 @@
 
 ## Open the sales opportunity
 
-1. Open Oracle CRM Cloud from <a href="../../labs/lab-environments/" target="_blank" rel="noopener">Lab Environments</a>. If you’re already signed in as Casey Brown, go to step 2. Otherwise, sign in with your usual lab password and this user ID.
+1. Open Oracle Cloud from <a href="../../labs/lab-environments/" target="_blank" rel="noopener">Lab Environments</a>. If you’re already signed in as Natalie Salesrep, go to step 2. Otherwise, sign in with your usual lab password and this user ID.
 
     ```
-    <copy>casey.brown</copy>
+    <copy>natalie.salesrep</copy>
     ```
 
     ![Oracle Cloud sign-in form with the user name and password fields outlined.](images/fusion-sign-in.png)
