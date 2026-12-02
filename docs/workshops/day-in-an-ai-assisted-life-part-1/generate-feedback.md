@@ -3,7 +3,8 @@
 ## Open Feedback Center
 
 Natalie helped present the loan proposal in Chicago. Use the feedback from that meeting to recognise what she did well and give her one action for the next customer visit.
-For this next step you need to sign out of Natalie Salesrep and login as casey.brown
+
+For this next step you first need to sign out of Natalie Salesrep and login as casey.brown
 
 1. From the sales opportunity, select the **Home** icon in the top bar.
 
